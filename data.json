@@ -1,0 +1,115 @@
+{
+    "models": {
+        "adriana": {
+            "name": "Adriana Lima",
+            "nationality": "Brasileña",
+            "birthYear": 1981,
+            "startYear": 1999,
+            "endYear": 2018,
+            "bio": "Considerada una de las Angels más icónicas de Victoria's Secret. Adriana Lima mantuvo el récord del Angel con más años activos, participando en numerosos fashion shows y campañas emblemáticas.",
+            "mainImage": "https://source.unsplash.com/800x1000/?model,portrait",
+            "stats": {
+                "yearsAsAngel": 19,
+                "fashionShows": 18,
+                "covers": 150
+            },
+            "gallery": [
+                "https://source.unsplash.com/800x600/?fashion,model",
+                "https://source.unsplash.com/800x600/?runway,model",
+                "https://source.unsplash.com/800x600/?portrait,model"
+            ],
+            "achievements": [
+                {
+                    "title": "Fantasy Bra",
+                    "year": "2008, 2010, 2014",
+                    "description": "Portó el prestigioso Fantasy Bra en múltiples ocasiones"
+                },
+                {
+                    "title": "Shows Consecutivos",
+                    "year": "1999-2018",
+                    "description": "Récord de participaciones consecutivas"
+                }
+            ],
+            "timeline": [
+                {"year": 1999, "event": "Primer show VS"},
+                {"year": 2000, "event": "Se convierte en Angel"},
+                {"year": 2008, "event": "Primer Fantasy Bra"},
+                {"year": 2018, "event": "Show final"}
+            ]
+        },
+        "alessandra": {
+            "name": "Alessandra Ambrosio",
+            "nationality": "Brasileña",
+            "birthYear": 1981,
+            "startYear": 2000,
+            "endYear": 2017,
+            "bio": "Una de las Angels más reconocidas, Alessandra Ambrosio destacó por su carisma y versatilidad en la pasarela. Su carrera en Victoria's Secret abarcó casi dos décadas.",
+            "mainImage": "https://source.unsplash.com/800x1000/?model,fashion",
+            "stats": {
+                "yearsAsAngel": 17,
+                "fashionShows": 17,
+                "covers": 120
+            },
+            "gallery": [
+                "https://source.unsplash.com/800x600/?model,runway",
+                "https://source.unsplash.com/800x600/?fashion,show",
+                "https://source.unsplash.com/800x600/?model,portrait"
+            ],
+            "achievements": [
+                {
+                    "title": "Fantasy Bra",
+                    "year": "2012, 2014",
+                    "description": "Lució el codiciado Fantasy Bra"
+                },
+                {
+                    "title": "PINK Line",
+                    "year": "2004-2006",
+                    "description": "Rostro principal de PINK"
+                }
+            ],
+            "timeline": [
+                {"year": 2000, "event": "Primer show VS"},
+                {"year": 2004, "event": "Se une a PINK"},
+                {"year": 2012, "event": "Fantasy Bra debut"},
+                {"year": 2017, "event": "Show final"}
+            ]
+        },
+        "gisele": {
+            "name": "Gisele Bündchen",
+            "nationality": "Brasileña",
+            "birthYear": 1980,
+            "startYear": 1999,
+            "endYear": 2006,
+            "bio": "Gisele Bündchen revolucionó la industria de la moda y fue una de las Angels más influyentes. Su impacto en Victoria's Secret y en la moda global es inigualable.",
+            "mainImage": "https://source.unsplash.com/800x1000/?supermodel,portrait",
+            "stats": {
+                "yearsAsAngel": 7,
+                "fashionShows": 8,
+                "covers": 200
+            },
+            "gallery": [
+                "https://source.unsplash.com/800x600/?fashion,blonde",
+                "https://source.unsplash.com/800x600/?model,beauty",
+                "https://source.unsplash.com/800x600/?runway,fashion"
+            ],
+            "achievements": [
+                {
+                    "title": "Fantasy Bra",
+                    "year": "2000, 2005",
+                    "description": "Presentó el Fantasy Bra más valioso"
+                },
+                {
+                    "title": "Contrato Récord",
+                    "year": "2000-2006",
+                    "description": "Uno de los contratos más lucrativos"
+                }
+            ],
+            "timeline": [
+                {"year": 1999, "event": "Primer show VS"},
+                {"year": 2000, "event": "Primer Fantasy Bra"},
+                {"year": 2005, "event": "Segundo Fantasy Bra"},
+                {"year": 2006, "event": "Último show"}
+            ]
+        }
+    }
+}

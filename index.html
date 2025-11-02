@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Victoria's Secret Angels</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div id="loader">Cargando...</div>
+
+    <div id="main-content">
+        <header>
+            <h1>Victoria's Secret Angels</h1>
+            <p>Iconos de la Moda y Leyendas de la Pasarela</p>
+        </header>
+
+        <div id="models-container">
+            <!-- Las tarjetas de modelos se generarán dinámicamente aquí -->
+        </div>
+
+        <div id="model-details">
+            <h2 id="model-name"></h2>
+            <div class="model-content">
+                <div class="bio-section">
+                    <p id="model-bio"></p>
+                    <button id="speak-bio">
+                        <i class="fas fa-volume-up"></i> Escuchar Biografía
+                    </button>
+                </div>
+
+                <div id="stats" class="stats-section">
+                    <!-- Estadísticas se generarán dinámicamente aquí -->
+                </div>
+
+                <div class="info-grid">
+                    <div id="achievements">
+                        <!-- Logros se generarán dinámicamente aquí -->
+                    </div>
+                </div>
+
+                <div class="charts-section">
+                    <div class="timeline-container">
+                        <h3>Línea de Tiempo de Carrera</h3>
+                        <canvas id="timeline-chart"></canvas>
+                    </div>
+                    <div class="chart-container">
+                        <h3>Años como Angel</h3>
+                        <canvas id="years-chart"></canvas>
+                    </div>
+                    <div class="chart-container">
+                        <h3>Fashion Shows</h3>
+                        <canvas id="shows-chart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
